@@ -1,0 +1,11 @@
+packet_size,protocol_type,failed_logins,login_attempts,is_attack
+450,tcp,0,1,0
+1200,udp,3,5,1
+300,tcp,0,0,0
+800,icmp,2,4,1
+500,tcp,0,1,0
+600,udp,1,2,0
+1500,tcp,4,6,1
+200,tcp,0,0,0
+900,udp,3,5,1
+350,tcp,0,1,0
